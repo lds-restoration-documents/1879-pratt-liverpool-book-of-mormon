@@ -1,0 +1,45 @@
+<!-- image 538 -->
+**Header:** 530 | III. NEPHI. | [CHAP. XXII.
+
+3. For thou shalt break forth on the right hand and on the left, and thy seed shall inherit the Gentiles, and make the desolate cities to be inhabited.
+
+4. Fear not, for thou shalt not be ashamed; neither be thou confounded, for thou shalt not be put to shame; for thou shalt forget the shame of thy youth, and shalt not remember the reproach of thy youth, and shalt not remember the reproach of thy widowhood any more.
+
+5. For thy maker, thy husband, the Lord of Hosts is his name; and thy Redeemer the Holy One of Israel; the God of the whole earth shall he be called.
+
+6. For the Lord hath called <sup>e</sup>thee as a woman forsaken and grieved in spirit, and a wife of youth, when thou wast refused, saith thy God.
+
+7. For a small moment have I forsaken thee, but with great mercies will I <sup>f</sup>gather thee.
+
+8.<!-- uncertain: the 8 is worn and resembles a 3 --> In a little wrath I hid my face from thee for a moment, but with everlasting kindness will I have mercy on thee, saith the Lord thy Redeemer.
+
+9. For this, the waters of Noah unto me, for as I have sworn that the waters of Noah should no more go over the earth, so have I sworn that I would not be wroth with thee.
+
+10. For the <sup>g</sup>mountains shall depart and the hills be removed, but my kindness shall not depart from thee, neither shall the <sup>h</sup>covenant of my people be removed, saith the Lord that hath mercy on thee.
+
+11. O thou afflicted, <sup>i</sup>tossed with tempest, and not comforted! behold, I <sup>j</sup>will lay thy stones with fair colours, and lay thy foundations with sapphires.
+
+12. And I will make thy windows of agates, and thy gates of carbuncles, and all thy borders of pleasant stones.
+
+13. And <sup>k</sup>all thy children shall be taught of the Lord; and great shall be the peace of thy children.
+
+14. In righteousness shalt thou be established, thou shalt be far from oppression, for thou shalt not fear, and from terror, for it shall not come near thee.
+
+15. Behold, they shall surely gather together against thee, not by me; whosoever shall gather together <sup>l</sup>against thee shall fall for thy sake.
+
+16. Behold, I have created the smith that bloweth the coals in the fire, and that bringeth forth an instrument for his work; and I have created the waster to destroy.
+
+17. No weapon that is formed against thee shall prosper; and every tongue that shall rise against thee in judgment thou shalt condemn. This is the heritage of the servants of the Lord, and their righteousness is of me, saith the Lord.
+
+---
+
+### Footnotes
+
+- <sup>e</sup> Israel.
+- <sup>f</sup> see e, I. Nep. 15.
+- <sup>g</sup> Hela. 12: 8—12. Isaiah 40: 4, 5.
+- <sup>h</sup> see j, III. Nep. 15.
+- <sup>i</sup> Isaiah 49: 21.
+- <sup>j</sup> the costliness and grandeur of their holy cities.
+- <sup>k</sup> Isaiah 60: 21. Jer. 31: 33, 34.<!-- uncertain: heavy inking; the 3s and 8s in these digits are hard to tell apart -->
+- <sup>l</sup> see j, I. Nep. 22.<!-- uncertain: "22" is blotted -->
