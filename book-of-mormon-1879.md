@@ -10,7 +10,7 @@ source_scan: Google Books digitization, page images from https://archive.org/det
 supplementary_scan: higher-resolution scan of the same copy, https://archive.org/details/bookmormonanacc01ofgoog (used only for damaged parts of images 372, 444 and 478)
 transcription_method: AI-assisted transcription from page images, each proofread once by a second AI pass; no full human proofread yet
 repository: https://github.com/lds-restoration-documents/1879-pratt-liverpool-book-of-mormon
-version: "2026-11-28+uncommitted+dirty"
+version: "v1.0.0 (2026-11-28, e69ad37)"
 ---
 
 <!-- page 001 -->
